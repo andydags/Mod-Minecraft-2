@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbalbrews:tea_black_cup",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:coffee_cup",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:tea_chamomile_cup",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "A": {
+      "tag": "capstone:create_addon_flight"
+    },
+    "S": {
+      "tag": "capstone:create_addon_sweets"
+    },
+    "E": {
+      "tag": "capstone:create_addon_enchanting"
+    },
+    "X": {
+      "item": "create:railway_casing"
+    },
+    "B": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "SXE",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "capstone:clockwork_paragon"
+  }
+}

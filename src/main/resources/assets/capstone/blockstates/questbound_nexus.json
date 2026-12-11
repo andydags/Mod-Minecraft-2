@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "capstone:block/questbound_nexus"
+    }
+  }
+}

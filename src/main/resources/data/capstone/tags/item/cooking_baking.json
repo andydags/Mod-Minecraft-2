@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bakery:cake_chocolate",
+      "required": false
+    },
+    {
+      "id": "bakery:strawberry_cake",
+      "required": false
+    },
+    {
+      "id": "bakery:sweet_berry_jam",
+      "required": false
+    }
+  ]
+}

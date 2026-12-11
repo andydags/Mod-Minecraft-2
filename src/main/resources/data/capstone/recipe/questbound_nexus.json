@@ -1,0 +1,40 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "H": {
+      "item": "capstone:starforged_heart"
+    },
+    "C": {
+      "item": "capstone:clockwork_paragon"
+    },
+    "E": {
+      "item": "minecraft:dragon_egg"
+    },
+    "W": {
+      "item": "capstone:worldweavers_orb"
+    },
+    "S": {
+      "item": "capstone:ascendant_sigil"
+    },
+    "B": {
+      "item": "capstone:eternal_banquet"
+    },
+    "T": {
+      "item": "minecraft:beacon"
+    }
+  },
+  "pattern": [
+    "NHN",
+    "CEW",
+    "SBT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "capstone:questbound_nexus"
+  }
+}

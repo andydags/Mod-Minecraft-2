@@ -1,0 +1,28 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "capstone:apotheosis_mythic"
+    },
+    "S": {
+      "tag": "capstone:apotheosis_sigils"
+    },
+    "G": {
+      "tag": "capstone:apotheosis_gems"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "pattern": [
+    "MSM",
+    "GNG",
+    "MSM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "capstone:ascendant_sigil"
+  }
+}

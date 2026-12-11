@@ -1,0 +1,34 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "capstone:cooking_feasts"
+    },
+    "K": {
+      "tag": "capstone:cooking_kaleidoscope"
+    },
+    "B": {
+      "tag": "capstone:cooking_brewery"
+    },
+    "H": {
+      "tag": "capstone:cooking_herbal"
+    },
+    "D": {
+      "tag": "capstone:cooking_baking"
+    },
+    "X": {
+      "item": "minecraft:enchanted_golden_apple"
+    }
+  },
+  "pattern": [
+    "FKF",
+    "BXH",
+    "FDF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "capstone:eternal_banquet"
+  }
+}

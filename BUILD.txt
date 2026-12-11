@@ -1,0 +1,4 @@
+Windows:  install JDK 21 (Temurin), open a terminal in this folder, run:  gradlew.bat build
+Mac/Linux: ./gradlew build
+Your jar: build/libs/capstone-1.0.0.jar  -> drop in your pack's mods folder.
+No local setup: push this folder to a GitHub repo; Actions tab -> "Build jar" -> download the capstone-jar artifact.

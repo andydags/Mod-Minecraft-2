@@ -1,0 +1,31 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "category": "misc",
+  "key": {
+    "T": {
+      "tag": "capstone:dim_twilight"
+    },
+    "A": {
+      "tag": "capstone:dim_aether"
+    },
+    "S": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "D": {
+      "item": "minecraft:ancient_debris"
+    }
+  },
+  "pattern": [
+    "TAT",
+    "SNS",
+    "DAD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "capstone:worldweavers_orb"
+  }
+}

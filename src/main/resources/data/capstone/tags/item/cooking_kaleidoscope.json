@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "kaleidoscope_cookery:stir_fried_beef_and_tomato",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:ancient_wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:sweet_wine_cup",
+      "required": false
+    }
+  ]
+}

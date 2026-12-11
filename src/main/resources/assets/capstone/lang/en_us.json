@@ -1,0 +1,15 @@
+{
+  "itemGroup.capstone": "Capstone: Quest Relics",
+  "tooltip.capstone.quest_item": "Quest submission item",
+  "item.capstone.starforged_heart": "Starforged Heart",
+  "item.capstone.starforged_heart.lore": "A Nether Star beats inside a netherite shell, wrapped in wings and shulker plating.",
+  "item.capstone.clockwork_paragon": "Clockwork Paragon",
+  "item.capstone.clockwork_paragon.lore": "The perfect machine. It only ever turns toward progress.",
+  "item.capstone.ascendant_sigil": "Ascendant Sigil",
+  "item.capstone.ascendant_sigil.lore": "Mythic dust and socketing runes, bound into one sigil.",
+  "item.capstone.eternal_banquet": "Eternal Banquet Platter",
+  "item.capstone.eternal_banquet.lore": "Every kitchen in the world cooked a course. Nobody leaves hungry.",
+  "item.capstone.worldweavers_orb": "Worldweaver's Orb",
+  "item.capstone.worldweavers_orb.lore": "Twilight, sky and nether swirl together inside the glass.",
+  "block.capstone.questbound_nexus": "Questbound Nexus"
+}

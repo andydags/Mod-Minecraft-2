@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aeronautics:levitite_blend",
+      "required": false
+    },
+    {
+      "id": "aeronautics:propeller_bearing",
+      "required": false
+    },
+    {
+      "id": "aeronautics:envelope_block",
+      "required": false
+    }
+  ]
+}

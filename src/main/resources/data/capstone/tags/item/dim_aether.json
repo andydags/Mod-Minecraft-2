@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:continuum_orb",
+      "required": false
+    },
+    {
+      "id": "aether:victory_medal",
+      "required": false
+    },
+    {
+      "id": "aether:enchanted_gravitite",
+      "required": false
+    },
+    {
+      "id": "aether:gold_dungeon_key",
+      "required": false
+    }
+  ]
+}

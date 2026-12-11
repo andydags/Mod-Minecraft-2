@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create_enchantment_industry:hyper_experience_bottle",
+      "required": false
+    },
+    {
+      "id": "create_enchantment_industry:experience_ingot",
+      "required": false
+    },
+    {
+      "id": "create_enchantment_industry:enchanting_guide",
+      "required": false
+    }
+  ]
+}

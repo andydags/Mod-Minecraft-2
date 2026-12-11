@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createconfectionery:bar_of_black_chocolate",
+      "required": false
+    },
+    {
+      "id": "createconfectionery:bar_of_ruby_chocolate",
+      "required": false
+    },
+    {
+      "id": "createconfectionery:chocolate_glazed_marshmallow",
+      "required": false
+    },
+    {
+      "id": "createconfectionery:blaze_cake_tin",
+      "required": false
+    }
+  ]
+}
